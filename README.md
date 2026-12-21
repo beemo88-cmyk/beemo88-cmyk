@@ -1,16 +1,67 @@
-## Hi there 👋
+# Blessing Moyo | beemo88-cmyk
 
-<!--
-**beemo88-cmyk/beemo88-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science & AI Engineering student**
 
-Here are some ideas to get you started:
+Exploring the language of computation — understanding systems from the ground up.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🟦 **Understand** · 🟪 **Experiment** · 🟨 **Build** · ⬛ **Refine**
+
+[Learning lab](#learning-lab) · [Build journal](#build-journal) · [Resource shelf](#resource-shelf) · [Repositories ↗](https://github.com/beemo88-cmyk?tab=repositories)
+
+---
+
+```python
+# beemo88-cmyk / research & development
+while learning:
+    question = explore()
+    experiment = build(question)
+    understanding = test(experiment)
+    document(understanding)
+```
+
+## Learning lab
+
+| Domain | Current focus |
+| :--- | :--- |
+| 🟦 **Computer science** | Programming languages, data structures, encoding and computation |
+| 🟪 **AI engineering** | LLMs, agentic systems, RAG and model context protocols |
+| 🟨 **Software engineering** | Python, Go, Git, testing and reproducible builds |
+| ⬛ **Systems thinking** | Architecture, reverse engineering and developer tooling |
+
+## Build journal
+
+Learning through small, testable projects rather than copying finished solutions.
+
+- **Prompt regression tester** — compare prompt behaviour across test cases.
+- **Semantic notes search** — retrieve relevant learning notes.
+- **Document QA with citations** — build source-grounded answers.
+- **Configuration drift explainer** — identify and explain changes between configurations.
+- **Mini model registry** — explore model training, versioning and inference.
+
+<details>
+<summary><strong>My engineering workflow</strong></summary>
+
+1. Understand the problem and its underlying mechanism.
+2. Design a small, verifiable solution.
+3. Implement one stage at a time.
+4. Run tests and investigate failures.
+5. Document the architecture and share what I learned.
+
+</details>
+
+## Resource shelf
+
+Curated public forks that support my studies. Credit belongs to their original maintainers.
+
+| Resource | Why I follow it |
+| :--- | :--- |
+| [AI Engineering from Scratch](https://github.com/beemo88-cmyk/ai-engineering-from-scratch) | Hands-on engineering projects |
+| [Awesome Reverse Engineering](https://github.com/beemo88-cmyk/awesome-reverse-engineering) | Understanding systems at lower levels |
+| [Claude Code Templates](https://github.com/beemo88-cmyk/claude-code-templates) | Agent and developer tooling |
+| [Markdown Tools for Books](https://github.com/beemo88-cmyk/markdown-tools-books) | Structured technical learning resources |
+
+---
+
+> **Don't just learn the syntax. Understand the system.**
+
+Currently learning, experimenting and building towards a future in AI engineering.
