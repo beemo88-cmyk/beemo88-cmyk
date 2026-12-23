@@ -6,7 +6,7 @@ Exploring the language of computation — understanding systems from the ground 
 
 🟦 **Understand** · 🟪 **Experiment** · 🟨 **Build** · ⬛ **Refine**
 
-[Learning lab](#learning-lab) · [Build journal](#build-journal) · [Resource shelf](#resource-shelf) · [Repositories ↗](https://github.com/beemo88-cmyk?tab=repositories)
+[Learning lab](#learning-lab) · [Credentials](#credentials) · [Build journal](#build-journal) · [Resource shelf](#resource-shelf) · [Repositories ↗](https://github.com/beemo88-cmyk?tab=repositories)
 
 ---
 
@@ -27,6 +27,18 @@ while learning:
 | 🟪 **AI engineering** | LLMs, agentic systems, RAG and model context protocols |
 | 🟨 **Software engineering** | Python, Go, Git, testing and reproducible builds |
 | ⬛ **Systems thinking** | Architecture, reverse engineering and developer tooling |
+
+## Credentials
+
+### IBM SkillsBuild — Artificial Intelligence Fundamentals
+
+<a href="https://www.credly.com/badges/8b55e1a2-9c93-473e-b226-4dea4eaf8068"><img src="https://images.credly.com/size/340x340/images/82b908e1-fdcd-4785-9d32-97f11ccbcf08/image.png" width="120" alt="IBM SkillsBuild Artificial Intelligence Fundamentals badge"></a>
+
+**Earned:** 23 December 2026 · **Learning roadmap:** Phase 1
+
+Foundational knowledge of machine learning, neural networks, deep learning, natural language processing, computer vision, AI ethics and IBM Watson Studio.
+
+[Verify credential ↗](https://www.credly.com/badges/8b55e1a2-9c93-473e-b226-4dea4eaf8068) · [View my Credly profile ↗](https://www.credly.com/users/blessing-moyo.f4282981)
 
 ## Build journal
 
