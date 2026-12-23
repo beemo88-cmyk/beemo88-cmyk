@@ -6,7 +6,7 @@ Exploring the language of computation — understanding systems from the ground 
 
 🟦 **Understand** · 🟪 **Experiment** · 🟨 **Build** · ⬛ **Refine**
 
-[Learning lab](#learning-lab) · [Credentials](#credentials) · [Build journal](#build-journal) · [Resource shelf](#resource-shelf) · [Repositories ↗](https://github.com/beemo88-cmyk?tab=repositories)
+[Learning lab](#learning-lab) · [Credentials](#credentials) · [Skills](#skills) · [Build journal](#build-journal) · [Resource shelf](#resource-shelf) · [Repositories ↗](https://github.com/beemo88-cmyk?tab=repositories)
 
 ---
 
@@ -39,6 +39,30 @@ while learning:
 Foundational knowledge of machine learning, neural networks, deep learning, natural language processing, computer vision, AI ethics and IBM Watson Studio.
 
 [Verify credential ↗](https://www.credly.com/badges/8b55e1a2-9c93-473e-b226-4dea4eaf8068) · [View my Credly profile ↗](https://www.credly.com/users/blessing-moyo.f4282981)
+
+## Skills
+
+### Credential-backed knowledge — IBM SkillsBuild
+
+The following learning areas are listed on my [Artificial Intelligence Fundamentals credential](https://www.credly.com/badges/8b55e1a2-9c93-473e-b226-4dea4eaf8068).
+
+| AI domain | Skills |
+| :--- | :--- |
+| 🟦 AI foundations | `Artificial Intelligence` · `AI Applications` · `AI Capabilities` |
+| 🟪 Machine learning | `Machine Learning` · `Deep Learning` · `Artificial Neural Networks` |
+| 🟨 Applied AI | `Natural Language Processing` · `Computer Vision` · `Chatbots` |
+| ⬛ Responsible AI & tools | `AI Ethics` · `Watson Studio` |
+
+### Practical engineering — developing through projects
+
+| Area | Tools and techniques |
+| :--- | :--- |
+| Programming | `Python` · `Go` · `C fundamentals` |
+| AI engineering | `LangChain` · `Semantic search` · `Document QA with citations` · `Prompt regression testing` |
+| Development workflow | `Git` · `GitHub` · `Linux` · `Testing` · `Technical documentation` |
+| Systems and ML practice | `Configuration drift analysis` · `Model versioning` · `Reverse engineering fundamentals` |
+
+I am developing these practical skills through hands-on learning and testable projects, rather than claiming expert-level proficiency.
 
 ## Build journal
 
