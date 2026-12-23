@@ -40,11 +40,21 @@ Foundational knowledge of machine learning, neural networks, deep learning, natu
 
 [Verify credential ↗](https://www.credly.com/badges/8b55e1a2-9c93-473e-b226-4dea4eaf8068) · [View my Credly profile ↗](https://www.credly.com/users/blessing-moyo.f4282981)
 
+### IBM SkillsBuild — Data Literacy
+
+<a href="https://www.credly.com/badges/649e8558-edf3-498a-b09a-1d29f97f8c5c"><img src="https://images.credly.com/size/340x340/images/07321564-3531-42b8-bdec-16aa29c506be/Badge_DataLiteracy.png" width="120" alt="IBM SkillsBuild Data Literacy badge"></a>
+
+**Earned:** 23 December 2026 · **Learning roadmap:** Phase 1
+
+Foundational knowledge of identifying reliable data sources, evaluating data quality, interpreting charts and using data ethically to support decisions.
+
+[Verify credential ↗](https://www.credly.com/badges/649e8558-edf3-498a-b09a-1d29f97f8c5c)
+
 ## Skills
 
 ### Credential-backed knowledge — IBM SkillsBuild
 
-The following learning areas are listed on my [Artificial Intelligence Fundamentals credential](https://www.credly.com/badges/8b55e1a2-9c93-473e-b226-4dea4eaf8068).
+AI learning areas listed on my [Artificial Intelligence Fundamentals credential](https://www.credly.com/badges/8b55e1a2-9c93-473e-b226-4dea4eaf8068).
 
 | AI domain | Skills |
 | :--- | :--- |
@@ -52,6 +62,15 @@ The following learning areas are listed on my [Artificial Intelligence Fundament
 | 🟪 Machine learning | `Machine Learning` · `Deep Learning` · `Artificial Neural Networks` |
 | 🟨 Applied AI | `Natural Language Processing` · `Computer Vision` · `Chatbots` |
 | ⬛ Responsible AI & tools | `AI Ethics` · `Watson Studio` |
+
+Data learning areas listed on my [Data Literacy credential](https://www.credly.com/badges/649e8558-edf3-498a-b09a-1d29f97f8c5c).
+
+| Data domain | Skills |
+| :--- | :--- |
+| 🟦 Data foundations | `Data Literacy` · `Data Sources` · `Data Collection` · `Data Tools` |
+| 🟪 Analysis and reasoning | `Analytical Thinking` · `Critical Thinking` · `Decision-Making` |
+| 🟨 Data presentation | `Chart Interpretation` · `Data Visualization` |
+| ⬛ Data quality and responsibility | `Data Quality` · `Data Ethics` · `Responsible Data Use` |
 
 ### Practical engineering — developing through projects
 
