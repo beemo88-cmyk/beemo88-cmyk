@@ -104,6 +104,18 @@ Learning through small, testable projects rather than copying finished solutions
 
 </details>
 
+## My Engineering Philosophy
+
+- Curiosity over memorisation.
+- Understanding over completion.
+- Evidence over assumptions.
+- Experimentation over fear of failure.
+- Mastery over speed.
+
+**Discover. Understand. Experiment. Build. Refine.**
+
+Learning is not about collecting answers. It is about developing the ability to discover, question, verify and understand them independently.
+
 ## Resource shelf
 
 Curated public forks that support my studies. Credit belongs to their original maintainers.
